@@ -1,4 +1,14 @@
-Welcome to the wiki of [Duels Extension] Placeholders.
+Welcome to the wiki of [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/).
+
+# Installation
+1. Install [Duels](https://www.spigotmc.org/resources/duels.20171/) if you haven't already.
+2. [Purchase the extension jar file.](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/)
+3. Stop your server.
+4. Drop the file in plugins/Duels/extensions/ folder.
+5. Start your server.
+
+# Usage
+Tutorial Video: https://www.youtube.com/watch?v=jzSMLbiYLvY
 
 # Commands
 
