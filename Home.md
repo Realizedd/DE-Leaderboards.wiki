@@ -1,4 +1,4 @@
-Welcome to the wiki of [[Duels Extension] Placeholders](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/).
+Welcome to the wiki of [[Duels Extension] Leaderboards](https://www.spigotmc.org/resources/duels-extension-leaderboards.59260/).
 
 # Installation
 1. Install [Duels](https://www.spigotmc.org/resources/duels.20171/) if you haven't already.
