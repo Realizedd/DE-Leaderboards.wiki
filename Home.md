@@ -14,7 +14,7 @@ Tutorial Video: https://www.youtube.com/watch?v=jzSMLbiYLvY
 
 | Command | Description |
 | --- | --- |
-| **/duels lb create [HEAD\|SIGN\|HOLOGRAM] [name] [wins\|losses\|kit name]** | Creates a leaderboard with given type and name at your location / looking sign. |
+| **/duels lb create [HEAD\|SIGN\|HOLOGRAM] [name] [-\|kit\|wins\|losses]** | Creates a leaderboard with given type and name at your location / looking sign. |
 | **/duels lb remove [HEAD\|SIGN\|HOLOGRAM] [name]** | Removes a leaderboard with given type and name. |
 | **/duels lb list [HEAD\|SIGN\|HOLOGRAM]** | Lists currently loaded leaderboards with given type. |
 | **/duels lb setrank [rank]** | Sets the rank of Head Leaderboard sign you're looking at. |
